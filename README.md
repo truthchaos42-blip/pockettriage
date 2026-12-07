@@ -1,5 +1,7 @@
 # PocketTriage — On-Device Privacy-First Shift & Executive Triage (Gemini Nano)
 
+[![PocketTriage Android CI](https://github.com/truthchaos42-blip/pockettriage/actions/workflows/android-ci.yml/badge.svg)](https://github.com/truthchaos42-blip/pockettriage/actions/workflows/android-ci.yml)
+
 **PocketTriage** (`traos.pockettriage`) is a privacy-first Android application that captures, extracts, and prioritizes clinical, executive, and shift-critical communications **100% on-device** using **Google Gemini Nano** via the **ML Kit GenAI Prompt API**. Sensitive communications never leave the device.
 
 ## Key Capabilities
