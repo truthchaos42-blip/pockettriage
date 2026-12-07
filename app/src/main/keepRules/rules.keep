@@ -1,0 +1,12 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+#
+# For more details, see
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# Fix firebase-components consumer rule for R8 full mode: ComponentDiscovery
+# instantiates ComponentRegistrar implementations (e.g., ML Kit's
+# CommonComponentRegistrar) reflectively via their zero-argument constructor.
+-keepclassmembers class * implements com.google.firebase.components.ComponentRegistrar {
+    <init>();
+}

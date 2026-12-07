@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Play Store flavor omits restricted SMS/Contacts permissions; uses Notification Capture & Visual Triage -->
+    <uses-permission
+        android:name="android.permission.READ_SMS"
+        tools:node="remove"
+        tools:ignore="PermissionImpliesUnsupportedChromeOsHardware" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" tools:node="remove" />
+
+</manifest>
